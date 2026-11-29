@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-11-28",
-  "banksSource": "İhtiyaç, konut ve taşıt: Hesapkurdu (28 Kasım 2026); taşıt: Hesap.com (28 Kasım 2026); konut listesinde görünmeyen bankalar önceki HangiKredi, Hesap.com, Teklifimgelsin (19-20 Kasım 2026) verisinden",
+  "banksDate": "2026-11-29",
+  "banksSource": "Taşıt: Hesapkurdu (28 Kasım 2026) ve Hesap.com (29 Kasım 2026); ihtiyaç: Hesap.com (29 Kasım 2026) ile kontrol, Hesapkurdu (28 Kasım 2026); konut: Hesapkurdu (28 Kasım 2026) ve önceki HangiKredi, Hesap.com, Teklifimgelsin (19-20 Kasım 2026) verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -473,13 +473,55 @@
       "url": "https://www.qnb.com.tr"
     },
     {
+      "bank": "Enpara",
+      "newCustomer": true,
+      "rate": 1.99,
+      "total": 50000,
+      "term": 6,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesap.com (29 Kasım) kartına göre",
+      "until": "",
+      "url": "https://www.enpara.com"
+    },
+    {
+      "bank": "ON Dijital",
+      "newCustomer": false,
+      "rate": 2.79,
+      "total": 150000,
+      "term": 12,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesap.com'a özel HESAPON koduyla",
+      "until": ""
+    },
+    {
+      "bank": "Odeabank",
+      "newCustomer": false,
+      "rate": 2.99,
+      "total": 500000,
+      "term": 12,
+      "items": "İhtiyaç kredisi",
+      "cond": "Mobil kanaldan başvuru; Hesap.com (29 Kasım) kartına göre",
+      "until": ""
+    },
+    {
+      "bank": "DenizBank",
+      "newCustomer": true,
+      "rate": 3.22,
+      "total": 100000,
+      "term": 36,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesap.com (29 Kasım) kartına göre",
+      "until": "",
+      "url": "https://www.denizbank.com"
+    },
+    {
       "bank": "Alternatif Bank",
       "newCustomer": true,
       "rate": 2.99,
       "total": 400000,
       "term": 12,
       "items": "İhtiyaç kredisi",
-      "cond": "3 ay ertelemeli ödeme. Hesapkurdu yeni müşterilere özel gösteriyor; Enuygun Finans'ta bu şart belirtilmiyor",
+      "cond": "3 ay ertelemeli ödeme. Hesapkurdu yeni müşterilere özel gösteriyor; Hesap.com (29 Kasım) aynı teklifi %3,29 olarak gösteriyor",
       "until": ""
     },
     {
@@ -520,7 +562,7 @@
       "total": 10000,
       "term": 1,
       "items": "10.000 TL ihtiyaç kredisi",
-      "cond": "",
+      "cond": "N Kolay üzerinden; Hesap.com'a göre N Kolay'da 5.000 TL, N Kolay Extra'da 10.000 TL (30 günde 2 kez)",
       "until": ""
     },
     {
@@ -544,6 +586,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-11-28",
-  "campaignsSource": "Hesapkurdu (28 Kasım 2026), EnUygunFinans (28 Kasım 2026), Hesapkurdu (25-27 Kasım 2026), CNN Türk (9 Ekim 2026) ve HangiKredi (19-21 Kasım 2026)"
+  "campaignsDate": "2026-11-29",
+  "campaignsSource": "Hesap.com (29 Kasım 2026), Hesapkurdu (25-28 Kasım 2026), EnUygunFinans (28 Kasım 2026), CNN Türk (9 Ekim 2026) ve HangiKredi (19-21 Kasım 2026)"
 }
