@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-11-30",
-  "banksSource": "İhtiyaç: Hesap.com (30 Kasım 2026) ile kontrol, EnUygunFinans (29 Kasım 2026), Hesapkurdu (28 Kasım 2026); taşıt: Hesapkurdu (28 Kasım 2026) ve Hesap.com (29 Kasım 2026); konut: Hesapkurdu (28 Kasım 2026) ve önceki HangiKredi, Hesap.com, Teklifimgelsin (19-20 Kasım 2026) verisi",
+  "banksDate": "2026-12-01",
+  "banksSource": "İhtiyaç: Hesapkurdu (1 Aralık 2026) ve Hesap.com (1 Aralık 2026); konut: Hesapkurdu (1 Aralık 2026) ve önceki HangiKredi, Hesap.com, Teklifimgelsin (19-20 Kasım 2026) verisi; taşıt: Hesapkurdu (30 Kasım 2026)",
   "banks": {
     "ihtiyac": [
       {
@@ -24,13 +24,8 @@
         "rate": 2.84
       },
       {
-        "bank": "GetirFinans",
-        "rate": 2.89,
-        "max": 650000
-      },
-      {
         "bank": "Odeabank",
-        "rate": 2.99,
+        "rate": 3.05,
         "max": 500000
       },
       {
@@ -47,6 +42,11 @@
         "max": 600000
       },
       {
+        "bank": "GetirFinans",
+        "rate": 3.29,
+        "max": 650000
+      },
+      {
         "bank": "Alternatif Bank",
         "rate": 3.29
       },
@@ -60,7 +60,7 @@
       },
       {
         "bank": "ING",
-        "rate": 3.49,
+        "rate": 3.54,
         "min": 0,
         "max": 600000,
         "minTerm": 3,
@@ -69,10 +69,6 @@
       {
         "bank": "Türkiye Finans",
         "rate": 3.54
-      },
-      {
-        "bank": "Enpara",
-        "rate": 3.59
       },
       {
         "bank": "HSBC",
@@ -96,12 +92,16 @@
         "maxTerm": 36
       },
       {
+        "bank": "Enpara",
+        "rate": 3.74
+      },
+      {
         "bank": "Dünya Katılım",
         "rate": 3.79
       },
       {
         "bank": "Şekerbank",
-        "rate": 3.9
+        "rate": 3.95
       },
       {
         "bank": "TEB / CEPTETEB",
@@ -134,14 +134,6 @@
       }
     ],
     "konut": [
-      {
-        "bank": "Akbank",
-        "rate": 2.85,
-        "min": 10000,
-        "max": 5000000,
-        "minTerm": 12,
-        "maxTerm": 120
-      },
       {
         "bank": "Albaraka Türk",
         "rate": 2.87,
@@ -195,6 +187,14 @@
         "maxTerm": 120
       },
       {
+        "bank": "Akbank",
+        "rate": 2.95,
+        "min": 10000,
+        "max": 5000000,
+        "minTerm": 12,
+        "maxTerm": 120
+      },
+      {
         "bank": "Halkbank",
         "rate": 2.99,
         "min": 500,
@@ -232,7 +232,7 @@
       },
       {
         "bank": "TEB",
-        "rate": 3.09
+        "rate": 3.25
       },
       {
         "bank": "Emlak Katılım",
@@ -334,8 +334,8 @@
       "total": 150000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans + 100.000 TL taksitli ek hesap",
-      "cond": "Kasım ayında ilk kez müşteri olanlara. Hesapkurdu (24 Kasım) kampanyayı 200.000 TL ihtiyaç kredisi %3,19 (24 ay) + 25.000 TL avans ve 100.000 TL ek hesap %0 (3 ay), toplam 325.000 TL olarak da gösteriyor",
-      "until": "2026-11-30",
+      "cond": "Yeni müşterilere; 25.000 TL nakit avans için kart koşulları ve 3 ay %0 seçeneğinde sigorta şartı var. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesap.com 1 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "until": "",
       "url": "https://www.qnb.com.tr"
     },
     {
@@ -345,8 +345,8 @@
       "total": 125000,
       "term": 3,
       "items": "100.000 TL Taksitli Artı Para + 25.000 TL taksitli avans",
-      "cond": "Akbank Mobil'den 1-30 Kasım'da müşteri olunmalı. Artı Para 75.000 TL; 100.000 TL için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Avans için Axess TROY kart başvurusu 30 Kasım'a kadar onaylanmalı",
-      "until": "2026-11-30",
+      "cond": "Akbank Mobil'den ilk kez müşteri olunmalı; 100.000 TL Artı Para için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Kasım'da müşteri olanların Artı Para hakkının 2-16 Aralık'ta kullanılabileceği bildiriliyor. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesap.com 1 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "until": "",
       "url": "https://www.akbank.com/kampanyalar/0faiz-oraniyla-nakit-firsati"
     },
     {
@@ -356,9 +356,9 @@
       "total": 100000,
       "term": 3,
       "items": "50.000 TL ihtiyaç kredisi + 50.000 TL Taksitli Avans Hesap",
-      "cond": "1-30 Kasım'da Garanti BBVA Mobil'den ilk kez müşteri olunmalı",
-      "until": "2026-11-30",
-      "url": "https://www.garantibbva.com.tr/tr/kampanyalar"
+      "cond": "1-15 Aralık'ta Garanti BBVA Mobil'den ilk kez müşteri olunmalı; kredi müşteri olduktan sonra 10 gün içinde mobil/internet şubeden alınmalı, hayat sigortası gerekli. Banka sayfası tarihi yıl belirtmeden '1-15 Aralık' olarak veriyor",
+      "until": "2026-12-15",
+      "url": "https://www.garantibbva.com.tr/kampanyalar/faizsiz-kredi-kampanyasi"
     },
     {
       "bank": "DenizBank",
@@ -367,8 +367,8 @@
       "total": 100000,
       "termText": "3-4 ay",
       "items": "50.000 TL ihtiyaç kredisi (4 ay) + 25.000 TL taksitli nakit avans + 25.000 TL Taksitli Kurtaran Hesap (3 ay)",
-      "cond": "MobilDeniz'den ilk kez müşteri olunmalı; kampanyalar 30 Kasım'da bitiyor, nakit avans 15 Aralık'a kadar kullanılmalı. CNN Türk (9 Ekim) kredi 65.000 TL, Kurtaran Hesap 10.000 TL olarak vermişti",
-      "until": "2026-11-30",
+      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesap.com 1 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "until": "",
       "url": "https://www.denizbank.com"
     },
     {
@@ -378,9 +378,9 @@
       "total": 75000,
       "termText": "3-6 ay",
       "items": "50.000 TL ihtiyaç kredisi (6 ay) + 25.000 TL taksitli nakit avans (3 ay)",
-      "cond": "CEPTETEB Mobil'den görüntülü görüşmeyle ilk kez müşteri olunmalı; kredi oranı Findeks puanına göre %0'dan başlıyor. Nakit avans kampanyası 31 Aralık 2026'ya kadar",
-      "until": "2026-11-30",
-      "url": "https://www.cepteteb.com.tr"
+      "cond": "CEPTETEB Mobil'den görüntülü görüşmeyle ilk kez müşteri olunmalı; Hoş Geldin Kredisi oranı Findeks puanına göre %0'dan başlıyor (tarih belirtilmemiş). Faizsiz taksitli nakit avans için 14 gün içinde kredi kartı başvurusu gerekli; avans kampanyası 31 Aralık 2026'ya kadar",
+      "until": "",
+      "url": "https://www.cepteteb.com.tr/urunler/kredi/avantajli-kredi-faizsiz-tna"
     },
     {
       "bank": "İş Bankası",
@@ -390,8 +390,8 @@
       "total": 100000,
       "termText": "2-3 ay",
       "items": "50.000 TL Anında Kredi (2-3 ay) + 50.000 TL ek hesap",
-      "cond": "19-30 Kasım'da İşCep 'Müşteri Olmak İstiyorum' ile görüntülü görüşmeyle müşteri olunmalı; kredi 3.000-50.000 TL, 23-65 yaş, 12 gün içinde kullanılmalı. EnUygunFinans ve Hesap.com (30 Kasım) oranı %0,99 gösteriyor",
-      "until": "2026-11-30",
+      "cond": "İşCep 'Müşteri Olmak İstiyorum' ile görüntülü görüşmeyle müşteri olunmalı; Anında Kredi ve Ek Hesap müşteri olduktan sonra 12 gün içinde açılmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesap.com 1 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "until": "",
       "url": "https://www.isbank.com.tr/musteri-olmak-istiyorum"
     },
     {
@@ -499,12 +499,12 @@
     },
     {
       "bank": "Odeabank",
-      "newCustomer": false,
-      "rate": 2.99,
+      "newCustomer": true,
+      "rate": 3.05,
       "total": 500000,
       "term": 12,
       "items": "İhtiyaç kredisi",
-      "cond": "Mobil kanaldan başvuru; Hesap.com (29 Kasım) kartına göre",
+      "cond": "Mobilden müşteri olanlara özel; Hesapkurdu ve Hesap.com (1 Aralık) %3,05 gösteriyor",
       "until": ""
     },
     {
@@ -521,11 +521,11 @@
     {
       "bank": "Alternatif Bank",
       "newCustomer": true,
-      "rate": 2.99,
+      "rate": 3.29,
       "total": 400000,
       "term": 12,
       "items": "İhtiyaç kredisi",
-      "cond": "3 ay ertelemeli ödeme. Hesapkurdu yeni müşterilere özel gösteriyor; Hesap.com (29 Kasım) aynı teklifi %3,29 olarak gösteriyor",
+      "cond": "3 ay ertelemeli ödeme; Hesapkurdu ve Hesap.com (1 Aralık) %3,29 gösteriyor",
       "until": ""
     },
     {
@@ -535,7 +535,7 @@
       "total": 600000,
       "term": 12,
       "items": "İhtiyaç kredisi",
-      "cond": "",
+      "cond": "Hesapkurdu 24 ay %3,19, Hesap.com (1 Aralık) 12 ay %3,29 gösteriyor",
       "until": ""
     },
     {
@@ -545,8 +545,18 @@
       "total": 40000,
       "term": 12,
       "items": "40.000 TL ihtiyaç kredisi",
-      "cond": "Hesapkurdu (25 Kasım) kartına göre; koşulları banka kanalından teyit edin",
+      "cond": "Hesapkurdu yeni müşterilere özel gösteriyor; CNN Türk (22 Kasım) maaş/emekli müşterilerine yönelik olarak veriyor. Koşulları banka kanalından teyit edin",
       "until": ""
+    },
+    {
+      "bank": "Ziraat Bankası",
+      "newCustomer": true,
+      "rate": 0,
+      "total": 25000,
+      "term": 3,
+      "items": "25.000 TL faizsiz, ücretsiz taksitli nakit avans (+5.000 TL Jest Lira)",
+      "cond": "Ziraat Mobil'den ilk kez müşteri olup Bankkart edinenlere; CNN Türk (22 Kasım) kaynağına göre",
+      "until": "2026-12-31"
     },
     {
       "bank": "Ziraat Dinamik",
@@ -572,10 +582,10 @@
     {
       "bank": "GetirFinans",
       "newCustomer": false,
-      "rate": 2.89,
+      "rate": 3.29,
       "total": 650000,
       "items": "İhtiyaç kredisi",
-      "cond": "",
+      "cond": "Hesapkurdu'daki %2,89 fırsatı 30 Kasım'da bitti; 1 Aralık'ta Hesapkurdu %3,29, Hesap.com %3,34 gösteriyor",
       "until": ""
     },
     {
@@ -590,6 +600,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-11-30",
-  "campaignsSource": "Hesap.com (30 Kasım 2026), EnUygunFinans (30 Kasım 2026), Hesapkurdu (25-28 Kasım 2026), CNN Türk (9 Ekim 2026) ve HangiKredi (19-21 Kasım 2026)"
+  "campaignsDate": "2026-12-01",
+  "campaignsSource": "Hesapkurdu (30 Kasım-1 Aralık 2026), Hesap.com (1 Aralık 2026), Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (22 Kasım 2026), Sabır Gazetesi (26 Kasım 2026)"
 }
