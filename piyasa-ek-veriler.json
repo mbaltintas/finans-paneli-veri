@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-05",
-  "banksSource": "Hesapkurdu ihtiyaç (4 Aralık 2026), konut ve taşıt (5 Aralık 2026) karşılaştırmaları, Hesap.com taşıt (5 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-07",
+  "banksSource": "Hesapkurdu ihtiyaç, konut ve taşıt (7 Aralık 2026) karşılaştırmaları, Hesap.com ihtiyaç ve taşıt (7 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -49,6 +49,10 @@
         "bank": "GetirFinans",
         "rate": 3.29,
         "max": 650000
+      },
+      {
+        "bank": "Aktif Bank",
+        "rate": 3.39
       },
       {
         "bank": "DenizBank",
@@ -104,6 +108,14 @@
         "maxTerm": 36
       },
       {
+        "bank": "ICBC Turkey",
+        "rate": 3.99
+      },
+      {
+        "bank": "Vakıf Katılım",
+        "rate": 3.99
+      },
+      {
         "bank": "Albaraka Türk",
         "rate": 4.0,
         "min": 250,
@@ -131,6 +143,10 @@
         "max": 999999,
         "minTerm": 1,
         "maxTerm": 36
+      },
+      {
+        "bank": "Ziraat Katılım",
+        "rate": 4.99
       }
     ],
     "konut": [
@@ -334,7 +350,7 @@
       "total": 150000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans + 100.000 TL taksitli ek hesap",
-      "cond": "Yeni müşterilere; 25.000 TL nakit avans için kart koşulları ve 3 ay %0 seçeneğinde sigorta şartı var. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 5 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "cond": "Yeni müşterilere; 25.000 TL nakit avans için kart koşulları ve 3 ay %0 seçeneğinde sigorta şartı var. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 6 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
       "until": "",
       "url": "https://www.qnb.com.tr"
     },
@@ -345,7 +361,7 @@
       "total": 125000,
       "term": 3,
       "items": "100.000 TL Taksitli Artı Para + 25.000 TL taksitli avans",
-      "cond": "Akbank Mobil'den ilk kez müşteri olunmalı; 100.000 TL Artı Para için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Kasım'da müşteri olanların Artı Para hakkının 2-16 Aralık'ta kullanılabileceği bildiriliyor. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 5 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "cond": "Akbank Mobil'den ilk kez müşteri olunmalı; 100.000 TL Artı Para için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Kasım'da müşteri olanların Artı Para hakkının 2-16 Aralık'ta kullanılabileceği bildiriliyor. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 6 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
       "until": "",
       "url": "https://www.akbank.com/kampanyalar/0faiz-oraniyla-nakit-firsati"
     },
@@ -377,7 +393,7 @@
       "total": 100000,
       "termText": "3-4 ay",
       "items": "50.000 TL ihtiyaç kredisi (4 ay) + 25.000 TL taksitli nakit avans + 25.000 TL Taksitli Kurtaran Hesap (3 ay)",
-      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesapkurdu 5 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor",
+      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu ve Hesapkurdu 6 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor",
       "until": "",
       "url": "https://www.denizbank.com"
     },
@@ -400,7 +416,7 @@
       "total": 100000,
       "termText": "2-3 ay",
       "items": "50.000 TL Anında Kredi (2-3 ay) + 50.000 TL ek hesap",
-      "cond": "İşCep 'Müşteri Olmak İstiyorum' ile görüntülü görüşmeyle müşteri olunmalı; Anında Kredi ve Ek Hesap müşteri olduktan sonra 12 gün içinde açılmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 5 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
+      "cond": "İşCep 'Müşteri Olmak İstiyorum' ile görüntülü görüşmeyle müşteri olunmalı; Anında Kredi ve Ek Hesap müşteri olduktan sonra 12 gün içinde açılmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu 6 Aralık'ta listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi",
       "until": "",
       "url": "https://www.isbank.com.tr/musteri-olmak-istiyorum"
     },
@@ -557,7 +573,7 @@
       "total": 250000,
       "term": 24,
       "items": "250.000 TL ihtiyaç kredisi",
-      "cond": "Hesapkurdu (5 Aralık) kartına göre oran %3,29'dan %2,99'a düştü; ON250 davet koduyla, 'Son 9 Gün' ibaresiyle. Tablo oranı (600.000 TL'ye kadar) %3,29",
+      "cond": "Hesapkurdu (6 Aralık) kartına göre oran %3,29'dan %2,99'a düştü; ON250 davet koduyla, 'Son 8 Gün' ibaresiyle. Tablo oranı (600.000 TL'ye kadar) %3,29",
       "until": "2026-12-13"
     },
     {
@@ -607,7 +623,7 @@
       "rate": 3.29,
       "total": 650000,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu (3 Aralık) %3,29 ve 'Yeni Müşterilere Özel' gösteriyor; Hesap.com %3,34",
+      "cond": "Hesapkurdu hesap açma sayfası (6 Aralık) %3,29 ve 'Yeni Müşterilere Özel' gösteriyor; faizsiz kredi sayfasında yeni müşteri etiketi yok; Hesap.com %3,29",
       "until": ""
     },
     {
@@ -641,8 +657,48 @@
       "items": "7.500 TL kredi",
       "cond": "Hesapkurdu (5 Aralık) kartına göre; yeni müşteri şartı belirtilmiyor",
       "until": ""
+    },
+    {
+      "bank": "ING",
+      "newCustomer": true,
+      "rate": 1.99,
+      "total": 50000,
+      "termText": "3-6 ay",
+      "items": "25.000 TL ihtiyaç kredisi (6 ay) + 25.000 TL taksitli ek hesap (3 ay)",
+      "cond": "Hesapkurdu hesap açma sayfası (6 Aralık) kartına göre",
+      "until": ""
+    },
+    {
+      "bank": "Halkbank",
+      "newCustomer": true,
+      "rate": 4.54,
+      "total": 250000,
+      "term": 24,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesapkurdu (6 Aralık) 'Yeni Müşterilere Özel' kartına göre",
+      "until": ""
+    },
+    {
+      "bank": "HSBC",
+      "newCustomer": false,
+      "rate": 3.78,
+      "total": 250000,
+      "term": 24,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesapkurdu (6 Aralık) kartına göre; yeni müşteri şartı belirtilmiyor",
+      "until": ""
+    },
+    {
+      "bank": "Aktif Bank",
+      "newCustomer": false,
+      "rate": 3.39,
+      "total": 1000000,
+      "term": 12,
+      "items": "BES teminatlı ihtiyaç kredisi",
+      "cond": "Bireysel emeklilik (BES) birikimi teminat gösterilmeli; Hesapkurdu (6 Aralık) kartına göre",
+      "until": ""
     }
   ],
-  "campaignsDate": "2026-12-05",
-  "campaignsSource": "Hesapkurdu faizsiz kredi listesi (5 Aralık 2026) ve ihtiyaç kredisi sayfası (4 Aralık 2026), Hesap.com (3-4 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-07",
+  "campaignsSource": "Hesapkurdu faizsiz kredi ve uzaktan hesap açma listeleri (6 Aralık 2026), Hesap.com (3-7 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
