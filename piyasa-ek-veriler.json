@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-07",
-  "banksSource": "Hesapkurdu ihtiyaç, konut ve taşıt (7 Aralık 2026) karşılaştırmaları, Hesap.com ihtiyaç ve taşıt (7 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-08",
+  "banksSource": "Hesapkurdu konut ve taşıt (8 Aralık 2026), Hesapkurdu ihtiyaç (7 Aralık 2026), Hesap.com taşıt (8 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -187,14 +187,6 @@
         "maxTerm": 120
       },
       {
-        "bank": "Akbank",
-        "rate": 2.95,
-        "min": 10000,
-        "max": 5000000,
-        "minTerm": 12,
-        "maxTerm": 120
-      },
-      {
         "bank": "Halkbank",
         "rate": 2.99,
         "min": 500,
@@ -236,6 +228,14 @@
         "min": 1000,
         "max": 2000000,
         "minTerm": 1,
+        "maxTerm": 120
+      },
+      {
+        "bank": "Akbank",
+        "rate": 3.05,
+        "min": 10000,
+        "max": 5000000,
+        "minTerm": 12,
         "maxTerm": 120
       },
       {
@@ -552,7 +552,7 @@
       "total": 125000,
       "term": 36,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu (3 Aralık) kartına göre",
+      "cond": "Hesapkurdu (3 Aralık) kartına göre 36 ay %2,99; Hesapkurdu 24 ay/250.000 TL listesinde 'Yeni Müşterilere Özel İhtiyaç Kredisi' %3,22 (önceki %3,58) olarak görünüyor",
       "until": "",
       "url": "https://www.denizbank.com"
     },
@@ -697,8 +697,17 @@
       "items": "BES teminatlı ihtiyaç kredisi",
       "cond": "Bireysel emeklilik (BES) birikimi teminat gösterilmeli; Hesapkurdu (6 Aralık) kartına göre",
       "until": ""
+    },
+    {
+      "bank": "Yapı Kredi",
+      "newCustomer": false,
+      "rate": 0,
+      "total": 20000,
+      "items": "20.000 TL faizsiz kredi",
+      "cond": "Hesapkurdu (8 Aralık) 'Haftanın Fırsatları' kutusuna göre; vade, koşullar ve yeni müşteri şartı belirtilmiyor",
+      "until": ""
     }
   ],
-  "campaignsDate": "2026-12-07",
-  "campaignsSource": "Hesapkurdu faizsiz kredi ve uzaktan hesap açma listeleri (6 Aralık 2026), Hesap.com (3-7 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-08",
+  "campaignsSource": "Hesapkurdu faizsiz kredi, uzaktan hesap açma ve Haftanın Fırsatları listeleri (6-8 Aralık 2026), Hesap.com (3-8 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
