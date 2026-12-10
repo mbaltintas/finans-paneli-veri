@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-09",
-  "banksSource": "Hesapkurdu konut (9 Aralık 2026), Hesapkurdu taşıt (8 Aralık 2026), Hesap.com ihtiyaç (9 Aralık 2026), Hesapkurdu ihtiyaç (8 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-10",
+  "banksSource": "Hesapkurdu ihtiyaç 24 ay/250.000 TL (10 Aralık 2026), Hesapkurdu konut (9 Aralık 2026), Hesapkurdu taşıt (8 Aralık 2026), Hesap.com ihtiyaç (9 Aralık 2026), Hesapkurdu ihtiyaç (8 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -33,7 +33,7 @@
       },
       {
         "bank": "Alternatif Bank",
-        "rate": 3.19
+        "rate": 2.89
       },
       {
         "bank": "ON Dijital",
@@ -393,7 +393,7 @@
       "total": 100000,
       "termText": "3-4 ay",
       "items": "50.000 TL ihtiyaç kredisi (4 ay) + 25.000 TL taksitli nakit avans + 25.000 TL Taksitli Kurtaran Hesap (3 ay)",
-      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu (8 Aralık) ve Hesap.com (9 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor",
+      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesapkurdu (10 Aralık) ve Hesap.com (9 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor",
       "until": "",
       "url": "https://www.denizbank.com"
     },
@@ -570,11 +570,11 @@
     {
       "bank": "Alternatif Bank",
       "newCustomer": true,
-      "rate": 3.19,
+      "rate": 2.89,
       "total": 400000,
       "term": 12,
       "items": "İhtiyaç kredisi",
-      "cond": "3 ay ertelemeli ödeme; Hesapkurdu ve Hesap.com (4 Aralık) %3,19 gösteriyor (önceki %3,39)",
+      "cond": "3 ay ertelemeli ödeme; Hesapkurdu (10 Aralık) %2,89 gösteriyor (önceki %3,19)",
       "until": ""
     },
     {
@@ -583,7 +583,7 @@
       "rate": 2.99,
       "total": 300000,
       "items": "250.000 TL ihtiyaç kredisi %2,99 (24 ay) + 50.000 TL Süper Ek Hesap (1 ay)",
-      "cond": "Hesapkurdu (8 Aralık) kartına göre, ON250 davet koduyla, 'Son 6 Gün' ibaresiyle; Hesap.com Süper Ek Hesap için %2,99 gösteriyor. Tablo oranı (600.000 TL'ye kadar) %3,29",
+      "cond": "Hesapkurdu (8 Aralık) kartına göre, ON250 davet koduyla, 'Son 6 Gün' ibaresiyle; Hesapkurdu (10 Aralık) %2,99 göstermeye devam ediyor; Hesap.com Süper Ek Hesap için %2,99 gösteriyor. Tablo oranı (600.000 TL'ye kadar) %3,29",
       "until": "2026-12-13",
       "termText": "1-24 ay"
     },
@@ -729,6 +729,6 @@
       "until": "2026-12-10"
     }
   ],
-  "campaignsDate": "2026-12-09",
-  "campaignsSource": "Hesapkurdu faizsiz kredi ve ihtiyaç kredisi listeleri (6-8 Aralık 2026), Hesap.com (9 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-10",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi listesi (10 Aralık 2026), Hesapkurdu faizsiz kredi ve ihtiyaç kredisi listeleri (6-8 Aralık 2026), Hesap.com (9 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
