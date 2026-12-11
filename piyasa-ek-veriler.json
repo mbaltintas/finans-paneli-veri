@@ -1,14 +1,14 @@
 {
   "policyRate": 36,
-  "policyNote": "TCMB 22 Ekim 2026'da %37'den %36'ya indirdi (Kasım'da PPK yok); 26 Kasım'da bir hafta vadeli repo ihalelerine ara verdi (fonlama %39 gecelik faizden). Sonraki PPK: 10 Aralık 2026",
+  "policyNote": "TCMB 10 Aralık 2026 PPK'da politika faizini %36'da sabit tuttu (gecelik borç verme %39, borçlanma %34,5); son indirim 22 Ekim'de %37'den %36'ya",
   "weeklyAvg": {
     "date": "2026-11-06",
     "konut": 41.33,
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-10",
-  "banksSource": "Hesapkurdu ihtiyaç 24 ay/250.000 TL (10 Aralık 2026), Hesapkurdu konut (9 Aralık 2026), Hesapkurdu taşıt (8 Aralık 2026), Hesap.com ihtiyaç (9 Aralık 2026), Hesapkurdu ihtiyaç (8 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-11",
+  "banksSource": "Hesapkurdu ihtiyaç 24 ay/250.000 TL (11 Aralık 2026), Hesapkurdu ihtiyaç 24 ay/250.000 TL (10 Aralık 2026), Hesapkurdu konut (9 Aralık 2026), Hesapkurdu taşıt (8 Aralık 2026), Hesap.com ihtiyaç (9 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, HangiKredi, Teklifimgelsin verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -67,7 +67,7 @@
       },
       {
         "bank": "Akbank",
-        "rate": 3.69,
+        "rate": 3.49,
         "min": 1000,
         "max": 250000,
         "minTerm": 1,
@@ -79,7 +79,7 @@
       },
       {
         "bank": "Enpara",
-        "rate": 3.74
+        "rate": 3.7
       },
       {
         "bank": "HSBC",
@@ -651,12 +651,12 @@
     {
       "bank": "Hadi Bank",
       "newCustomer": false,
-      "rate": 1.99,
-      "rateText": "%1,99 kâr payı",
+      "rate": 2.99,
+      "rateText": "%2,99 kâr payı",
       "total": 250000,
       "term": 24,
       "items": "Alışveriş kredisi (ihtiyaç finansmanı)",
-      "cond": "Hesapkurdu (8 Aralık) %1,99 kâr payı gösteriyor, Hesap.com (9 Aralık) %2,99; yeni müşteri şartı belirtilmiyor",
+      "cond": "Hesapkurdu (10 Aralık) ve Hesap.com (9 Aralık) %2,99 kâr payı gösteriyor (önceki Hesapkurdu %1,99); yeni müşteri şartı belirtilmiyor",
       "until": ""
     },
     {
@@ -723,12 +723,12 @@
       "bank": "Yapı Kredi",
       "newCustomer": true,
       "rate": 0,
-      "total": 20000,
-      "items": "20.000 TL hoş geldin fırsatı (SINIRSIZ20BIN kodu)",
-      "cond": "Yapı Kredi Mobil'den, SINIRSIZ20BIN koduyla, 2-10 Aralık; Hesapkurdu (8 Aralık) 'İndirim Fırsatı' (kredi değil) olarak, Hesap.com (9 Aralık) hoş geldin avansı olarak gösteriyor; vade belirtilmiyor",
-      "until": "2026-12-10"
+      "total": 100000,
+      "items": "100.000 TL'ye kadar %0 faizli esnek hesap (EHSIFIRFAIZ kodu)",
+      "cond": "Hesap.com'a özel (11 Aralık), EHSIFIRFAIZ koduyla yeni müşterilere; vade ve bitiş tarihi belirtilmiyor. Önceki SINIRSIZ20BIN hoş geldin avansı 10 Aralık'ta sona erdi",
+      "until": ""
     }
   ],
-  "campaignsDate": "2026-12-10",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi listesi (10 Aralık 2026), Hesapkurdu faizsiz kredi ve ihtiyaç kredisi listeleri (6-8 Aralık 2026), Hesap.com (9 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-11",
+  "campaignsSource": "Hesapkurdu faizsiz kredi listesi (10 Aralık 2026), Hesapkurdu ihtiyaç kredisi listesi (11 Aralık 2026), Hesap.com faizsiz ürünler (11 Aralık 2026), Hesap.com (9 Aralık 2026), Haberkenti (20 Kasım 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
