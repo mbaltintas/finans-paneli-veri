@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-14",
-  "banksSource": "Hesap.com ihtiyaç 12 ay/50.000 TL (14 Aralık 2026), Hesap.com taşıt 36 ay/250.000 TL (14 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (13 Aralık 2026), Hesapkurdu konut 120 ay/1.000.000 TL (14 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-15",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL (15 Aralık 2026), Hesap.com konut 120 ay/1.000.000 TL ve taşıt 36 ay/250.000 TL (15 Aralık 2026), Hesapkurdu konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (14 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi, Teklifimgelsin verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -28,6 +28,11 @@
         "rate": 2.89
       },
       {
+        "bank": "GetirFinans",
+        "rate": 2.89,
+        "max": 650000
+      },
+      {
         "bank": "Anadolubank",
         "rate": 3.09,
         "min": 1000,
@@ -41,21 +46,12 @@
         "max": 600000
       },
       {
-        "bank": "GetirFinans",
-        "rate": 3.29,
-        "max": 650000
-      },
-      {
         "bank": "Aktif Bank",
         "rate": 3.39
       },
       {
-        "bank": "Akbank",
-        "rate": 3.49,
-        "min": 1000,
-        "max": 250000,
-        "minTerm": 1,
-        "maxTerm": 36
+        "bank": "DenizBank",
+        "rate": 3.4
       },
       {
         "bank": "ING",
@@ -74,8 +70,20 @@
         "rate": 3.6
       },
       {
-        "bank": "DenizBank",
-        "rate": 3.71
+        "bank": "TEB / CEPTETEB",
+        "rate": 3.6,
+        "min": 1000,
+        "max": 500000,
+        "minTerm": 3,
+        "maxTerm": 36
+      },
+      {
+        "bank": "Akbank",
+        "rate": 3.74,
+        "min": 1000,
+        "max": 250000,
+        "minTerm": 1,
+        "maxTerm": 36
       },
       {
         "bank": "Enpara",
@@ -99,16 +107,12 @@
         "rate": 3.89
       },
       {
-        "bank": "Şekerbank",
-        "rate": 3.9
+        "bank": "Emlak Katılım",
+        "rate": 3.89
       },
       {
-        "bank": "TEB / CEPTETEB",
-        "rate": 3.99,
-        "min": 1000,
-        "max": 500000,
-        "minTerm": 3,
-        "maxTerm": 36
+        "bank": "Şekerbank",
+        "rate": 3.95
       },
       {
         "bank": "ICBC Turkey",
@@ -127,16 +131,16 @@
         "maxTerm": 36
       },
       {
+        "bank": "Ziraat Bankası",
+        "rate": 4.09
+      },
+      {
         "bank": "İş Bankası",
         "rate": 4.13
       },
       {
-        "bank": "Ziraat Bankası",
-        "rate": 4.29
-      },
-      {
         "bank": "Halkbank",
-        "rate": 4.39,
+        "rate": 4.54,
         "max": 250000
       },
       {
@@ -159,18 +163,18 @@
     ],
     "konut": [
       {
-        "bank": "Albaraka Türk",
-        "rate": 2.87,
-        "min": 1000,
-        "max": 3000000,
-        "minTerm": 1,
-        "maxTerm": 120
-      },
-      {
         "bank": "Yapı Kredi",
         "rate": 2.88,
         "min": 1000,
         "max": 10000000,
+        "minTerm": 1,
+        "maxTerm": 120
+      },
+      {
+        "bank": "Türkiye Finans",
+        "rate": 2.88,
+        "min": 1000,
+        "max": 3500000,
         "minTerm": 1,
         "maxTerm": 120
       },
@@ -185,14 +189,6 @@
       {
         "bank": "Ziraat Katılım",
         "rate": 2.89
-      },
-      {
-        "bank": "Türkiye Finans",
-        "rate": 2.9,
-        "min": 1000,
-        "max": 3500000,
-        "minTerm": 1,
-        "maxTerm": 120
       },
       {
         "bank": "Halkbank",
@@ -220,6 +216,14 @@
         "min": 10000,
         "max": 8500000,
         "minTerm": 3,
+        "maxTerm": 120
+      },
+      {
+        "bank": "Albaraka Türk",
+        "rate": 3,
+        "min": 1000,
+        "max": 3000000,
+        "minTerm": 1,
         "maxTerm": 120
       },
       {
@@ -525,17 +529,6 @@
     {
       "bank": "Enpara",
       "newCustomer": true,
-      "rate": 2.89,
-      "total": 250000,
-      "term": 12,
-      "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu (8 Aralık) kartına göre, 'Son 7 Gün' ibaresiyle; masrafsız bankacılık",
-      "until": "2026-12-14",
-      "url": "https://www.enpara.com"
-    },
-    {
-      "bank": "Enpara",
-      "newCustomer": true,
       "rate": 1.99,
       "total": 50000,
       "term": 6,
@@ -629,10 +622,10 @@
     {
       "bank": "GetirFinans",
       "newCustomer": true,
-      "rate": 3.29,
+      "rate": 2.89,
       "total": 650000,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu (8 Aralık) %3,29, Hesap.com (12 Aralık) %3,34 ve 'Yeni Müşterilere Özel' gösteriyor; 8-30 Aralık'ta 'günlük' koduyla müşteri olanlara Ocak'ta günlük hesapta +%2 ek getiri",
+      "cond": "Hesapkurdu (15 Aralık) %2,89 gösteriyor (önceki %3,29), Hesap.com (12 Aralık) 'Yeni Müşterilere Özel'; 8-30 Aralık'ta 'günlük' koduyla müşteri olanlara Ocak'ta günlük hesapta +%2 ek getiri",
       "until": ""
     },
     {
@@ -688,6 +681,16 @@
       "until": ""
     },
     {
+      "bank": "ING",
+      "newCustomer": true,
+      "rate": 3.39,
+      "total": 250000,
+      "term": 24,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesap.com'a özel (15 Aralık); kart metninde yeni müşterilere özel olduğu belirtiliyor",
+      "until": ""
+    },
+    {
       "bank": "Halkbank",
       "newCustomer": true,
       "rate": 4.54,
@@ -738,6 +741,6 @@
       "url": "https://www.enpara.com"
     }
   ],
-  "campaignsDate": "2026-12-14",
-  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (14 Aralık 2026), Hesapkurdu haftanın fırsatları (13 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Hesapkurdu faizsiz kredi ve ihtiyaç kredisi listeleri (10-11 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-15",
+  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (15 Aralık 2026), Hesapkurdu ihtiyaç kredisi ve haftanın fırsatları (15 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
