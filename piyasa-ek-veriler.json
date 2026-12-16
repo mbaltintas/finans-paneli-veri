@@ -394,8 +394,8 @@
       "total": 100000,
       "term": 3,
       "items": "50.000 TL ihtiyaç kredisi + 50.000 TL Taksitli Avans Hesap",
-      "cond": "1-15 Aralık'ta Garanti BBVA Mobil'den ilk kez müşteri olunmalı; kredi müşteri olduktan sonra 10 gün içinde mobil/internet şubeden alınmalı, hayat sigortası gerekli. Banka sayfası tarihi yıl belirtmeden '1-15 Aralık' olarak veriyor. Gazete Birlik (10 Aralık) kampanyayı 1-31 Aralık 2026 olarak veriyor; banka sayfası 1-15 Aralık diyor",
-      "until": "2026-12-15",
+      "cond": "Garanti BBVA Mobil'den ilk kez müşteri olunmalı; kredi müşteri olduktan sonra 10 gün içinde mobil/internet şubeden alınmalı, hayat sigortası gerekli. Banka sayfası tarihi yıl belirtmeden '1-15 Aralık' olarak veriyor; Gazete Birlik (10 Aralık) 1-31 Aralık 2026 diyor ve Hesap.com (16 Aralık) ile Hesapkurdu (15 Aralık) listelemeye devam ediyor. 15 Aralık sonrası geçerliliği banka sitesinde teyit edilmedi",
+      "until": "",
       "url": "https://www.garantibbva.com.tr/kampanyalar/faizsiz-kredi-kampanyasi"
     },
     {
@@ -522,7 +522,7 @@
       "total": 375000,
       "termText": "3-24 ay",
       "items": "250.000 TL ihtiyaç kredisi %2,99 (24 ay) + 25.000 TL nakit avans ve 100.000 TL ek hesap %0 (3 ay)",
-      "cond": "Hesap.com (3 Aralık) kartına göre",
+      "cond": "Hesap.com (3 Aralık) kartına göre; Hesapkurdu (15 Aralık) 'Nakit Fırsatı' olarak yalnız 250.000 TL ihtiyaç kredisi %2,99 (24 ay) gösteriyor",
       "until": "",
       "url": "https://www.qnb.com.tr"
     },
@@ -741,6 +741,6 @@
       "url": "https://www.enpara.com"
     }
   ],
-  "campaignsDate": "2026-12-15",
-  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (15 Aralık 2026), Hesapkurdu ihtiyaç kredisi ve haftanın fırsatları (15 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları (1 Aralık 2026), CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-16",
+  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (16 Aralık 2026), Hesapkurdu ihtiyaç kredisi ve haftanın fırsatları (15 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları, CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
