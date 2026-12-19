@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-18",
-  "banksSource": "Hesapkurdu taşıt 48 ay/200.000 TL ve Hesap.com taşıt 36 ay/250.000 TL (18 Aralık 2026), Hesap.com ihtiyaç 12 ay/400.000 TL ve 18 ay/200.000 TL (18 Aralık 2026; oranlar önceki 12 ay/100.000 TL listesiyle tutarlı), Hesapkurdu ihtiyaç 12 ay/100.000 TL (17 Aralık 2026), Hesapkurdu konut 120 ay/1.000.000 TL (14 Aralık 2026), Hesap.com konut 120 ay/1.000.000 TL (15 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi, Teklifimgelsin verisi",
+  "banksDate": "2026-12-19",
+  "banksSource": "Hesapkurdu konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (19 Aralık 2026), Hesap.com konut 120 ay/1.000.000 TL, taşıt 48 ay/200.000 TL ve ihtiyaç 12 ay/100.000 TL (19 Aralık 2026), Teklifimgelsin ihtiyaç 12 ay/100.000 TL (19 Aralık 2026), Hesapkurdu ihtiyaç 12 ay/100.000 TL (17 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -116,7 +116,7 @@
       },
       {
         "bank": "Şekerbank",
-        "rate": 3.95
+        "rate": 3.9
       },
       {
         "bank": "ICBC Turkey",
@@ -144,7 +144,7 @@
       },
       {
         "bank": "Halkbank",
-        "rate": 4.54,
+        "rate": 4.39,
         "max": 250000
       },
       {
@@ -166,6 +166,14 @@
       }
     ],
     "konut": [
+      {
+        "bank": "Vakıfbank",
+        "rate": 2.84,
+        "min": 10000,
+        "max": 8500000,
+        "minTerm": 3,
+        "maxTerm": 120
+      },
       {
         "bank": "Yapı Kredi",
         "rate": 2.88,
@@ -195,6 +203,14 @@
         "rate": 2.89
       },
       {
+        "bank": "Kuveyt Türk",
+        "rate": 2.98,
+        "min": 1000,
+        "max": 3000000,
+        "minTerm": 1,
+        "maxTerm": 120
+      },
+      {
         "bank": "Halkbank",
         "rate": 2.99,
         "min": 500,
@@ -215,23 +231,7 @@
         "rate": 2.99
       },
       {
-        "bank": "Vakıfbank",
-        "rate": 2.99,
-        "min": 10000,
-        "max": 8500000,
-        "minTerm": 3,
-        "maxTerm": 120
-      },
-      {
         "bank": "Albaraka Türk",
-        "rate": 3,
-        "min": 1000,
-        "max": 3000000,
-        "minTerm": 1,
-        "maxTerm": 120
-      },
-      {
-        "bank": "Kuveyt Türk",
         "rate": 3,
         "min": 1000,
         "max": 3000000,
@@ -263,11 +263,23 @@
         "maxTerm": 120
       },
       {
+        "bank": "İş Bankası",
+        "rate": 3.1
+      },
+      {
         "bank": "TEB",
         "rate": 3.25
       },
       {
+        "bank": "DenizBank",
+        "rate": 3.25
+      },
+      {
         "bank": "Emlak Katılım",
+        "rate": 3.39
+      },
+      {
+        "bank": "Alternatif Bank",
         "rate": 3.39
       },
       {
@@ -285,6 +297,10 @@
       {
         "bank": "ICBC Turkey",
         "rate": 3.83
+      },
+      {
+        "bank": "Anadolubank",
+        "rate": 3.9
       }
     ],
     "tasit": [
@@ -310,7 +326,7 @@
       },
       {
         "bank": "Kuveyt Türk",
-        "rate": 3.37
+        "rate": 3.35
       },
       {
         "bank": "Alternatif Bank",
@@ -390,7 +406,7 @@
       "total": 150000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans + 100.000 TL taksitli ek hesap",
-      "cond": "Yeni müşterilere; 25.000 TL nakit avans için kart koşulları ve 3 ay %0 seçeneğinde sigorta şartı var. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (14 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi. Gazete Birlik (10 Aralık) Aralık için 25.000 TL kredi + 25.000 TL nakit avans + 50.000 TL ek hesap (toplam 100.000 TL) veriyor; QNB Kredi Kartı/Xtra onayı gerekli, Fix, GO ve Miles&Smiles hariç",
+      "cond": "Yeni müşterilere; 25.000 TL nakit avans için kart koşulları ve 3 ay %0 seçeneğinde sigorta şartı var. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (14 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi. Gazete Birlik (10 Aralık) Aralık için 25.000 TL kredi + 25.000 TL nakit avans + 50.000 TL ek hesap (toplam 100.000 TL) veriyor; QNB Kredi Kartı/Xtra onayı gerekli, Fix, GO ve Miles&Smiles hariç. Hisse.net (16 Aralık) ve Hesap.com (19 Aralık) 150.000 TL paket (25.000 kredi + 25.000 nakit avans + 100.000 ek hesap) olarak veriyor",
       "until": "",
       "url": "https://www.qnb.com.tr"
     },
@@ -401,7 +417,7 @@
       "total": 125000,
       "term": 3,
       "items": "100.000 TL Taksitli Artı Para + 25.000 TL taksitli avans",
-      "cond": "Akbank Mobil'den ilk kez müşteri olunmalı; 100.000 TL Artı Para için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Kasım'da müşteri olanların Artı Para hakkının 2-16 Aralık'ta kullanılabileceği bildiriliyor. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (14 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi. Gazete Birlik (10 Aralık) Aralık için 25.000 TL taksitli avans + 75.000 TL taksitli ek hesap (toplam 100.000 TL), 31 Aralık 2026'ya kadar veriyor",
+      "cond": "Akbank Mobil'den ilk kez müşteri olunmalı; 100.000 TL Artı Para için otomatik fatura talimatı + yeni kartla en az 2.500 TL harcama. Kasım'da müşteri olanların Artı Para hakkının 2-16 Aralık'ta kullanılabileceği bildiriliyor. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (14 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi. Gazete Birlik (10 Aralık) Aralık için 25.000 TL taksitli avans + 75.000 TL taksitli ek hesap (toplam 100.000 TL), 31 Aralık 2026'ya kadar veriyor. Hisse.net (16 Aralık) ve Hesap.com (19 Aralık) 125.000 TL paket olarak veriyor",
       "until": "",
       "url": "https://www.akbank.com/kampanyalar/0faiz-oraniyla-nakit-firsati"
     },
@@ -433,7 +449,7 @@
       "total": 100000,
       "termText": "3-4 ay",
       "items": "50.000 TL ihtiyaç kredisi (4 ay) + 25.000 TL taksitli nakit avans + 25.000 TL Taksitli Kurtaran Hesap (3 ay)",
-      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (12 Aralık) ve Hesapkurdu (13 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor. Gazete Birlik (10 Aralık): hayat sigortası ve KKB puanı şartı; kredi tutarı 50.000 veya 65.000 TL, kurtaran hesap 10.000-25.000 TL olarak geçiyor",
+      "cond": "MobilDeniz'den ilk kez müşteri olunmalı. Kasım kampanyası (30 Kasım'da bitti); Hesap.com (12 Aralık) ve Hesapkurdu (13 Aralık) listelemeye devam ediyor, Aralık geçerliliği banka sitesinde henüz teyit edilmedi; Enuygun Finans'a göre taksitli nakit avans hakkı 15 Aralık 2026'ya kadar kullanılabiliyor. Gazete Birlik (10 Aralık): hayat sigortası ve KKB puanı şartı; kredi tutarı 50.000 veya 65.000 TL, kurtaran hesap 10.000-25.000 TL olarak geçiyor. Hisse.net (16 Aralık) 50.000 TL kredi (4 ay) + 25.000 TL avans + 25.000 TL kurtaran hesap olarak veriyor",
       "until": "",
       "url": "https://www.denizbank.com"
     },
@@ -800,6 +816,6 @@
       "url": "https://www.enpara.com"
     }
   ],
-  "campaignsDate": "2026-12-18",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi 12 ay/100.000 TL ve faizsiz kredi sayfaları (16-17 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları (18 Aralık 2026), Hesapkurdu taşıt kredisi fırsatları (18 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları, CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-19",
+  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (19 Aralık 2026), Hesapkurdu ihtiyaç kredisi 12 ay/100.000 TL ve faizsiz kredi sayfaları (16-17 Aralık 2026), Hisse.net faizsiz kredi haberi (16 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Teklifimgelsin (19 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları, CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
