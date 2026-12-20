@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-19",
-  "banksSource": "Hesapkurdu konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (19 Aralık 2026), Hesap.com konut 120 ay/1.000.000 TL, taşıt 48 ay/200.000 TL ve ihtiyaç 12 ay/100.000 TL (19 Aralık 2026), Teklifimgelsin ihtiyaç 12 ay/100.000 TL (19 Aralık 2026), Hesapkurdu ihtiyaç 12 ay/100.000 TL (17 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi verisi",
+  "banksDate": "2026-12-20",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (20 Aralık 2026), Hesap.com ihtiyaç 12 ay/100.000 TL, konut 120 ay/1.000.000 TL ve taşıt 36 ay/250.000 TL (20 Aralık 2026), Teklifimgelsin ihtiyaç 12 ay/100.000 TL (20 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (19 Aralık 2026); listede olmayan bankalar için önceki Hesap.com, Hesapkurdu, HangiKredi verisi",
   "banks": {
     "ihtiyac": [
       {
@@ -483,7 +483,7 @@
       "total": 50000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans",
-      "cond": "Hesapkurdu (8 Aralık) 25.000 TL kredi + 25.000 TL taksitli nakit avans olarak gösteriyor; Hesap.com (18 Aralık) yalnız 25.000 TL kredi (3 ay %0) gösteriyor",
+      "cond": "Hesapkurdu (20 Aralık) 25.000 TL kredi + 25.000 TL taksitli nakit avans (toplam 50.000 TL, 3 ay %0) olarak gösteriyor; Hesap.com (20 Aralık) yalnız 25.000 TL kredi (3 ay %0) gösteriyor",
       "until": "",
       "url": "https://www.qnb.com.tr",
       "linkNote": "Fenerpara bir QNB ürünüdür; bağlantı QNB'nin sitesine gider."
@@ -495,7 +495,7 @@
       "total": 50000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans",
-      "cond": "Hesapkurdu (8 Aralık) 25.000 TL kredi + 25.000 TL taksitli nakit avans olarak gösteriyor; Hesap.com (18 Aralık) yalnız 25.000 TL kredi (3 ay %0) gösteriyor",
+      "cond": "Hesapkurdu (20 Aralık) 25.000 TL kredi + 25.000 TL taksitli nakit avans (toplam 50.000 TL, 3 ay %0) olarak gösteriyor; Hesap.com (20 Aralık) yalnız 25.000 TL kredi (3 ay %0) gösteriyor",
       "until": "",
       "url": "https://www.qnb.com.tr",
       "linkNote": "GSPara bir QNB ürünüdür; bağlantı QNB'nin sitesine gider."
@@ -520,6 +520,18 @@
       "term": 3,
       "items": "50.000 TL ihtiyaç finansmanı",
       "cond": "Mobil şubeden yeni müşteri olanlara; Gazete Birlik (10 Aralık) 50.000 TL, 3 ay %0 kâr payı olarak teyit ediyor. Önceki kaynaklarda %2,99 kâr payıyla 100.000 TL olarak da geçiyordu",
+      "until": "",
+      "url": "https://www.turkiyefinans.com.tr"
+    },
+    {
+      "bank": "Türkiye Finans",
+      "newCustomer": true,
+      "rate": 3.54,
+      "rateText": "%3,54 kâr payı",
+      "total": 100000,
+      "term": 12,
+      "items": "İhtiyaç finansmanı",
+      "cond": "Hesapkurdu (20 Aralık) 'Yeni Müşterilere Özel' kartına göre",
       "until": "",
       "url": "https://www.turkiyefinans.com.tr"
     },
@@ -588,7 +600,7 @@
       "total": 250000,
       "term": 12,
       "items": "250.000 TL ihtiyaç kredisi",
-      "cond": "Hesapkurdu (17 Aralık) 'Yeni Müşterilere Özel', 'Son 5 Gün' olarak gösteriyor",
+      "cond": "Hesapkurdu (20 Aralık) 'Yeni Müşterilere Özel', 'Son 2 Gün' olarak gösteriyor",
       "until": "",
       "url": "https://www.enpara.com"
     },
@@ -609,7 +621,7 @@
       "total": 300000,
       "termText": "1-24 ay",
       "items": "250.000 TL ihtiyaç kredisi (24 ay) + 50.000 TL Süper Ek Hesap (1 ay)",
-      "cond": "ON250 davet koduyla, sigorta şartlı; Hesapkurdu (17 Aralık) 'Son 5 Gün' olarak gösteriyor",
+      "cond": "ON250 davet koduyla, sigorta şartlı; Hesapkurdu (20 Aralık) 'Son 2 Gün' olarak gösteriyor",
       "until": ""
     },
     {
@@ -700,7 +712,7 @@
       "rate": 2.89,
       "total": 650000,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu (15 Aralık) %2,89 gösteriyor (önceki %3,29), Hesap.com (12 Aralık) 'Yeni Müşterilere Özel'; 8-30 Aralık'ta 'günlük' koduyla müşteri olanlara Ocak'ta günlük hesapta +%2 ek getiri",
+      "cond": "Hesap.com (20 Aralık) 12 ay %2,89 gösteriyor; Hesapkurdu (20 Aralık) 'Düşük Faizli' %3,29 gösteriyor. 8-30 Aralık'ta 'günlük' koduyla müşteri olanlara Ocak'ta günlük hesapta +%2 ek getiri",
       "until": ""
     },
     {
@@ -814,8 +826,19 @@
       "cond": "Üst üste 3 ay 'Ayın Enparalısı' olan mevcut müşterilere 4. ayda; Gazete Birlik (10 Aralık) kaynağına göre, banka sitesinde teyit edilmedi",
       "until": "2026-12-31",
       "url": "https://www.enpara.com"
+    },
+    {
+      "bank": "Vakıf Katılım",
+      "newCustomer": true,
+      "rate": 3.99,
+      "rateText": "%3,99 kâr payı",
+      "total": 100000,
+      "term": 12,
+      "items": "İhtiyaç finansmanı",
+      "cond": "Hesapkurdu (20 Aralık) 'Yeni Müşterilere Özel' kartına göre",
+      "until": ""
     }
   ],
-  "campaignsDate": "2026-12-19",
-  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları (19 Aralık 2026), Hesapkurdu ihtiyaç kredisi 12 ay/100.000 TL ve faizsiz kredi sayfaları (16-17 Aralık 2026), Hisse.net faizsiz kredi haberi (16 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Teklifimgelsin (19 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları, CNN Türk (9 Ekim ve 22 Kasım 2026)"
+  "campaignsDate": "2026-12-20",
+  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları ve Hesapkurdu ihtiyaç kredisi 12 ay/100.000 TL (20 Aralık 2026), Hisse.net faizsiz kredi haberi (16 Aralık 2026), Gazete Birlik faizsiz kredi listesi (10 Aralık 2026), Teklifimgelsin (20 Aralık 2026), Enuygun Finans, Garanti BBVA ve CEPTETEB kampanya sayfaları, CNN Türk (9 Ekim ve 22 Kasım 2026)"
 }
