@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-22",
-  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (22 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (21 Aralık 2026), Hesap.com ihtiyaç (22 Aralık 2026), taşıt ve konut; Teklifimgelsin; listede olmayan bankalar için önceki veriler",
+  "banksDate": "2026-12-23",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (22 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL sıfır araç ve Hesap.com taşıt 48 ay/200.000 TL (23 Aralık 2026), Hesap.com ihtiyaç ve konut; Teklifimgelsin; listede olmayan bankalar için önceki veriler",
   "banks": {
     "ihtiyac": [
       {
@@ -418,7 +418,7 @@
       },
       {
         "bank": "Halkbank",
-        "rate": 4.04
+        "rate": 3.99
       },
       {
         "bank": "DenizBank",
@@ -466,7 +466,7 @@
       "total": 150000,
       "term": 3,
       "items": "25.000 TL ihtiyaç kredisi + 25.000 TL taksitli nakit avans + 100.000 TL taksitli ek hesap",
-      "cond": "Yeni müşterilere; QNB Mobil'den görüntülü görüşme veya qnb.com.tr üzerinden başvuru. QNB sayfası 150.000 TL toplamı %0, 3 ay olarak veriyor (kampanya tarihi belirtilmiyor). Nakit avans QNB Kredi Kartı/Xtra ile ve kart limitinin %25'ine kadar; %0 oran sigortalı seçenekte geçerli. 1 Eylül 2025'ten sonra açık QNB bireysel kartı olanlar hariç. Hesapkurdu 'Haftanın Fırsatları' (22 Aralık) 165.000 TL, Hesap.com (22 Aralık) 150.000 TL gösteriyor. Gazete Birlik (10 Aralık) ek hesabı 50.000 TL, toplamı 100.000 TL veriyor",
+      "cond": "Yeni müşterilere; QNB Mobil'den görüntülü görüşme veya qnb.com.tr üzerinden başvuru. QNB sayfası 150.000 TL toplamı %0, 3 ay olarak veriyor (kampanya tarihi belirtilmiyor). Nakit avans QNB Kredi Kartı/Xtra ile ve kart limitinin %25'ine kadar; %0 oran sigortalı seçenekte geçerli. 1 Eylül 2025'ten sonra açık QNB bireysel kartı olanlar hariç. Hesapkurdu (22 Aralık) 165.000 TL (25.000 TL kredi + 40.000 TL taksitli nakit avans + 100.000 TL taksitli ek hesap), Hesap.com (22 Aralık) 150.000 TL gösteriyor. Gazete Birlik (10 Aralık) ek hesabı 50.000 TL, toplamı 100.000 TL veriyor",
       "until": "",
       "url": "https://www.qnb.com.tr/kredi-ve-kredi-karti"
     },
@@ -626,7 +626,7 @@
       "total": 250000,
       "term": 36,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesap.com'a özel teklif (22 Aralık; 36 ay vadeye kadar, önceki kayıtta 24 ay)",
+      "cond": "Hesap.com'a özel teklif (22 Aralık; 36 ay vadeye kadar, önceki kayıtta 24 ay); Hesapkurdu (22 Aralık) yeni müşterilere 12 ay %2,89 ile 250.000 TL gösteriyor",
       "until": "",
       "url": "https://www.enpara.com"
     },
@@ -879,6 +879,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-12-22",
-  "campaignsSource": "Hesap.com ihtiyaç kredisi fırsatları ve Hesapkurdu ihtiyaç kredisi (22 Aralık 2026), QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans (8 Aralık 2026), Hisse.net (16 Aralık 2026), Gazete Birlik (10 Aralık 2026); listede olmayanlar için önceki veriler"
+  "campaignsDate": "2026-12-23",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi (22 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları, QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans (8 Aralık 2026), Hisse.net (16 Aralık 2026), Gazete Birlik (10 Aralık 2026); listede olmayanlar için önceki veriler"
 }
