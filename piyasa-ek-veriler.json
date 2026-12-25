@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-24",
-  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (24 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (23 Aralık 2026) ve Hesap.com taşıt 48 ay/200.000 TL (24 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç) için önceki veriler",
+  "banksDate": "2026-12-25",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (25 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (24 Aralık 2026) ve Hesap.com taşıt 48 ay/200.000 TL (25 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç) için önceki veriler",
   "banks": {
     "ihtiyac": [
       {
@@ -123,14 +123,6 @@
         "rate": 3.9
       },
       {
-        "bank": "Akbank",
-        "rate": 3.94,
-        "min": 1000,
-        "max": 250000,
-        "minTerm": 1,
-        "maxTerm": 36
-      },
-      {
         "bank": "ICBC Turkey",
         "rate": 3.99,
         "min": 1000,
@@ -155,12 +147,16 @@
         "maxTerm": 36
       },
       {
-        "bank": "Ziraat Bankası",
-        "rate": 4.09
+        "bank": "Akbank",
+        "rate": 4.04,
+        "min": 1000,
+        "max": 250000,
+        "minTerm": 1,
+        "maxTerm": 36
       },
       {
-        "bank": "İş Bankası",
-        "rate": 4.11
+        "bank": "Ziraat Bankası",
+        "rate": 4.09
       },
       {
         "bank": "Halkbank",
@@ -179,6 +175,10 @@
         "max": 999999,
         "minTerm": 1,
         "maxTerm": 36
+      },
+      {
+        "bank": "İş Bankası",
+        "rate": 5.01
       }
     ],
     "konut": [
@@ -878,6 +878,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-12-24",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi (24 Aralık 2026), İş Bankası kampanya sayfası, Hisse.net (16 Aralık 2026), Gazete Birlik (10 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları, QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans; listede olmayanlar için önceki veriler"
+  "campaignsDate": "2026-12-25",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları (25 Aralık 2026), İş Bankası kampanya sayfası, Hisse.net (16 Aralık 2026), Gazete Birlik (10 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları, QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans; listede olmayanlar için önceki veriler"
 }
