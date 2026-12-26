@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-25",
-  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL ve konut 120 ay/1.000.000 TL (25 Aralık 2026), Hesapkurdu taşıt 48 ay/200.000 TL (24 Aralık 2026) ve Hesap.com taşıt 48 ay/200.000 TL (25 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç) için önceki veriler",
+  "banksDate": "2026-12-26",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL, konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (26 Aralık 2026), Hesap.com taşıt 48 ay/200.000 TL (26 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç, Odeabank taşıt) için önceki veriler",
   "banks": {
     "ihtiyac": [
       {
@@ -41,11 +41,6 @@
         "max": 650000
       },
       {
-        "bank": "ON Dijital",
-        "rate": 3.39,
-        "max": 600000
-      },
-      {
         "bank": "Aktif Bank",
         "rate": 3.39,
         "min": 1000,
@@ -70,20 +65,20 @@
         "maxTerm": 36
       },
       {
-        "bank": "ING",
-        "rate": 3.59,
-        "min": 0,
-        "max": 600000,
-        "minTerm": 3,
-        "maxTerm": 36
-      },
-      {
         "bank": "Kuveyt Türk",
         "rate": 3.6
       },
       {
         "bank": "Fibabanka",
         "rate": 3.67
+      },
+      {
+        "bank": "ING",
+        "rate": 3.69,
+        "min": 0,
+        "max": 600000,
+        "minTerm": 3,
+        "maxTerm": 36
       },
       {
         "bank": "Enpara",
@@ -93,6 +88,11 @@
         "bank": "HSBC",
         "rate": 3.78,
         "max": 250000
+      },
+      {
+        "bank": "ON Dijital",
+        "rate": 3.79,
+        "max": 600000
       },
       {
         "bank": "Ziraat Dinamik",
@@ -418,7 +418,7 @@
       },
       {
         "bank": "Halkbank",
-        "rate": 4.04
+        "rate": 3.99
       },
       {
         "bank": "DenizBank",
@@ -491,6 +491,17 @@
       "cond": "Akbank bireysel kredi kartı olmayıp ilk kez Axess alanlara; kart limitinin %25'ine kadar. Hesap.com (22 Aralık) 'İlk Axesslilere özel' 40.000 TL gösteriyor (banka sayfasında 25.000 TL idi). Başvuru 1-31 Aralık 2026, avans kullanımı 31 Ocak 2027'ye kadar",
       "until": "2026-12-31",
       "url": "https://www.akbank.com/kampanyalar/0-faizli-taksitli-avans-kampanyasi"
+    },
+    {
+      "bank": "Akbank",
+      "newCustomer": true,
+      "rate": 0,
+      "rateText": "%0 – %3,79",
+      "total": 540000,
+      "termText": "3-24 ay",
+      "items": "500.000 TL ihtiyaç kredisi %3,79 (24 ay) + 40.000 TL taksitli nakit avans %0 (3 ay)",
+      "cond": "Hesapkurdu (26 Aralık) 'Nakit Fırsatı – Yeni Müşterilere Özel' kartına göre; koşulları banka kanalından teyit edin",
+      "until": ""
     },
     {
       "bank": "Garanti BBVA",
@@ -625,8 +636,8 @@
       "total": 250000,
       "term": 36,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesap.com'a özel teklif (22 Aralık; 36 ay vadeye kadar, önceki kayıtta 24 ay); Hesapkurdu (22 Aralık) yeni müşterilere 12 ay %2,89 ile 250.000 TL gösteriyor",
-      "until": "",
+      "cond": "Hesap.com'a özel teklif (22 Aralık; %2,69, 36 ay vadeye kadar); Hesapkurdu (26 Aralık) yeni müşterilere 36 ay %2,89 ile 250.000 TL 'Son 6 Gün' olarak gösteriyor",
+      "until": "2026-12-31",
       "url": "https://www.enpara.com"
     },
     {
@@ -667,20 +678,11 @@
       "bank": "ON Dijital",
       "newCustomer": true,
       "rate": 2.99,
-      "total": 300000,
+      "rateText": "%2,99 – %3,79",
+      "total": 650000,
       "termText": "1-24 ay",
-      "items": "250.000 TL ihtiyaç kredisi (24 ay) + 50.000 TL Süper Ek Hesap (1 ay)",
-      "cond": "ON250 davet koduyla, sigorta şartlı; Hesapkurdu (20 Aralık) 'Son 2 Gün' olarak gösteriyordu, 22 Aralık'ta 'Haftanın Fırsatları'nda ON Dijital 650.000 TL %2,99–%3,39 olarak listeleniyor",
-      "until": ""
-    },
-    {
-      "bank": "ON Dijital",
-      "newCustomer": true,
-      "rate": 3.39,
-      "total": 600000,
-      "term": 24,
-      "items": "İhtiyaç kredisi",
-      "cond": "Hesap.com (21 Aralık) \"Yeni Müşterilere Özel\" kartına göre; 24 ay vadeye kadar 600.000 TL",
+      "items": "600.000 TL ihtiyaç kredisi %3,79 (24 ay) + 50.000 TL Süper Ek Hesap %2,99 (1 ay)",
+      "cond": "Hesapkurdu (26 Aralık) 'Düşük Faizli Fırsat – Yeni Müşterilere Özel' kartına göre; önceki kayıtlarda 250.000 TL kredi %2,99 (ON250 kodu, sigorta şartlı) ve Hesap.com'da 600.000 TL %3,39 olarak geçiyordu",
       "until": ""
     },
     {
@@ -817,6 +819,26 @@
       "until": ""
     },
     {
+      "bank": "ING",
+      "newCustomer": true,
+      "rate": 3.89,
+      "total": 600000,
+      "term": 6,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesapkurdu (26 Aralık) 'Yeni Müşterilere Özel' kartına göre; 6 ay vade",
+      "until": ""
+    },
+    {
+      "bank": "ING",
+      "newCustomer": false,
+      "rate": 3.39,
+      "total": 200000,
+      "term": 24,
+      "items": "İhtiyaç kredisi",
+      "cond": "Hesapkurdu'ya özel (26 Aralık, 'Son 6 Gün'); yeni müşteri şartı belirtilmiyor",
+      "until": "2026-12-31"
+    },
+    {
       "bank": "Halkbank",
       "newCustomer": true,
       "rate": 4.54,
@@ -878,6 +900,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-12-25",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları (25 Aralık 2026), İş Bankası kampanya sayfası, Hisse.net (16 Aralık 2026), Gazete Birlik (10 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları, QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans; listede olmayanlar için önceki veriler"
+  "campaignsDate": "2026-12-26",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları (26 Aralık 2026), İş Bankası kampanya sayfası, Gazete Birlik (10 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları, QNB, Garanti BBVA ve Akbank kampanya sayfaları, Enuygun Finans, Mynet Finans; listede olmayanlar için önceki veriler"
 }
