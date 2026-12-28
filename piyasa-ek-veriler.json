@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-27",
-  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL, konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (27 Aralık 2026), Hesap.com ihtiyaç 12 ay/50.000 TL (27 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç, Odeabank taşıt) için önceki veriler",
+  "banksDate": "2026-12-28",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL, konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (28 Aralık 2026), Hesap.com ihtiyaç 12 ay/50.000 TL (28 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ihtiyaç, Odeabank taşıt) için önceki veriler",
   "banks": {
     "ihtiyac": [
       {
@@ -341,10 +341,6 @@
         "rate": 3.29
       },
       {
-        "bank": "Türkiye Finans",
-        "rate": 3.44
-      },
-      {
         "bank": "Vakıf Katılım",
         "rate": 3.34
       },
@@ -371,6 +367,10 @@
       {
         "bank": "Garanti BBVA",
         "rate": 3.4
+      },
+      {
+        "bank": "Türkiye Finans",
+        "rate": 3.44
       },
       {
         "bank": "Ziraat Katılım",
@@ -418,7 +418,7 @@
       },
       {
         "bank": "Halkbank",
-        "rate": 4.04
+        "rate": 3.99
       },
       {
         "bank": "DenizBank",
@@ -636,7 +636,7 @@
       "total": 250000,
       "term": 36,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesap.com'a özel teklif (22 Aralık; %2,69, 36 ay vadeye kadar); Hesapkurdu (26 Aralık) yeni müşterilere 36 ay %2,89 ile 250.000 TL 'Son 6 Gün' olarak gösteriyor",
+      "cond": "Hesap.com'a özel teklif (28 Aralık; %2,69, 36 ay vadeye kadar); Hesapkurdu (28 Aralık) yeni müşterilere 36 ay %2,89 ile 250.000 TL 'Son 4 Gün' olarak gösteriyor",
       "until": "2026-12-31",
       "url": "https://www.enpara.com"
     },
@@ -644,10 +644,10 @@
       "bank": "QNB",
       "newCustomer": true,
       "rate": 2.69,
-      "total": 225000,
+      "total": 240000,
       "termText": "3 ve 12 ay",
-      "items": "100.000 TL ihtiyaç kredisi %2,69 (12 ay) + 25.000 TL nakit avans ve 100.000 TL ek hesap %0 (3 ay)",
-      "cond": "Hesap.com (3 Aralık) kartına göre; Hesapkurdu (3 Aralık) yalnız 100.000 TL ihtiyaç kredisi %2,69 (12 ay) gösteriyor",
+      "items": "100.000 TL ihtiyaç kredisi %2,69 (12 ay) + 40.000 TL taksitli nakit avans ve 100.000 TL taksitli ek hesap %0 (3 ay)",
+      "cond": "Hesap.com (28 Aralık) kartına göre (önceki kayıtta 25.000 TL avansla 225.000 TL); Hesapkurdu (28 Aralık) yalnız 100.000 TL ihtiyaç kredisi %2,69 (12 ay) gösteriyor",
       "until": "",
       "url": "https://www.qnb.com.tr"
     },
@@ -656,10 +656,10 @@
       "newCustomer": true,
       "rate": 2.99,
       "rateText": "%0 – %2,99",
-      "total": 375000,
+      "total": 390000,
       "termText": "3-24 ay",
-      "items": "250.000 TL ihtiyaç kredisi %2,99 (24 ay) + 25.000 TL nakit avans ve 100.000 TL ek hesap %0 (3 ay)",
-      "cond": "Hesap.com (3 Aralık) kartına göre; Hesapkurdu (24 Aralık) 'Nakit Fırsatı – Yeni Müşterilere Özel' olarak yalnız 250.000 TL ihtiyaç kredisi %2,99 (24 ay) gösteriyor",
+      "items": "250.000 TL ihtiyaç kredisi %2,99 (24 ay) + 40.000 TL taksitli nakit avans ve 100.000 TL taksitli ek hesap %0 (3 ay)",
+      "cond": "Hesap.com (28 Aralık) kartına göre (önceki kayıtta 25.000 TL avansla 375.000 TL); Hesapkurdu (28 Aralık) 'Nakit Fırsatı – Yeni Müşterilere Özel' olarak yalnız 250.000 TL ihtiyaç kredisi %2,99 (24 ay) gösteriyor",
       "until": "",
       "url": "https://www.qnb.com.tr"
     },
@@ -682,7 +682,7 @@
       "total": 650000,
       "termText": "1-24 ay",
       "items": "600.000 TL ihtiyaç kredisi %3,79 (24 ay) + 50.000 TL Süper Ek Hesap %2,99 (1 ay)",
-      "cond": "Hesapkurdu (26 Aralık) 'Düşük Faizli Fırsat – Yeni Müşterilere Özel' kartına göre; önceki kayıtlarda 250.000 TL kredi %2,99 (ON250 kodu, sigorta şartlı) ve Hesap.com'da 600.000 TL %3,39 olarak geçiyordu",
+      "cond": "Hesapkurdu (28 Aralık) 'Düşük Faizli Fırsat – Yeni Müşterilere Özel' kartına göre; Hesap.com (28 Aralık) 600.000 TL %3,79 (24 ay) ve 50.000 TL Süper Ek Hesap %2,99 (1 ay) olarak ayrı gösteriyor",
       "until": ""
     },
     {
@@ -744,7 +744,7 @@
       "total": 120000,
       "termText": "3-12 ay",
       "items": "100.000 TL dijital kredi %3,19 (12 ay) + 20.000 TL taksitli avans %1,99 (3 ay)",
-      "cond": "Hesap.com (21 Aralık) yeni müşterilere 12 ay için %2,99 gösteriyor (kayıtta %3,19)",
+      "cond": "Hesapkurdu ve Hesap.com (28 Aralık) yeni müşterilere 12 ay kredi için %3,19 gösteriyor; Hesap.com metni '%1,99'dan başlayan faiz oranlarıyla' diyor",
       "until": ""
     },
     {
@@ -835,7 +835,7 @@
       "total": 200000,
       "term": 24,
       "items": "İhtiyaç kredisi",
-      "cond": "Hesapkurdu'ya özel (26 Aralık, 'Son 6 Gün'); yeni müşteri şartı belirtilmiyor",
+      "cond": "Hesapkurdu'ya özel (28 Aralık, 'Son 4 Gün'); yeni müşteri şartı belirtilmiyor",
       "until": "2026-12-31"
     },
     {
@@ -900,6 +900,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-12-27",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları ve Yılbaşı Kredisi sayfası (27 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları (27 Aralık 2026), Enuygun Finans, İş Bankası kampanya sayfası, Gazete Birlik (10 Aralık 2026), QNB, Garanti BBVA ve Akbank kampanya sayfaları, Mynet Finans; listede olmayanlar için önceki veriler"
+  "campaignsDate": "2026-12-28",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları ve Yılbaşı Kredisi sayfası (28 Aralık 2026), Hesap.com ihtiyaç kredisi fırsatları (28 Aralık 2026), Enuygun Finans, İş Bankası kampanya sayfası, Gazete Birlik (10 Aralık 2026), QNB, Garanti BBVA ve Akbank kampanya sayfaları, Mynet Finans; listede olmayanlar için önceki veriler"
 }
