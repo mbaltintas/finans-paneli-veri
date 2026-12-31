@@ -7,8 +7,8 @@
     "tasit": 39.16,
     "ihtiyac": 59.2
   },
-  "banksDate": "2026-12-30",
-  "banksSource": "Hesapkurdu konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (30 Aralık 2026), Hesap.com taşıt 48 ay/200.000 TL (30 Aralık 2026), Hesapkurdu ihtiyaç 12 ay/100.000 TL (29 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ve İş Bankası ihtiyaç, Dünya Katılım konut, Odeabank taşıt) için önceki veriler",
+  "banksDate": "2026-12-31",
+  "banksSource": "Hesapkurdu ihtiyaç 12 ay/100.000 TL, konut 120 ay/1.000.000 TL ve taşıt 48 ay/200.000 TL (31 Aralık 2026); listede olmayan bankalar (ör. Yapı Kredi ve İş Bankası ihtiyaç, Dünya Katılım konut, Odeabank taşıt) için önceki veriler",
   "banks": {
     "ihtiyac": [
       {
@@ -17,10 +17,6 @@
       },
       {
         "bank": "GSPara",
-        "rate": 2.69
-      },
-      {
-        "bank": "QNB",
         "rate": 2.69
       },
       {
@@ -39,6 +35,10 @@
         "bank": "GetirFinans",
         "rate": 3.29,
         "max": 650000
+      },
+      {
+        "bank": "QNB",
+        "rate": 3.34
       },
       {
         "bank": "Aktif Bank",
@@ -119,14 +119,6 @@
         "maxTerm": 12
       },
       {
-        "bank": "Akbank",
-        "rate": 3.89,
-        "min": 1000,
-        "max": 250000,
-        "minTerm": 1,
-        "maxTerm": 36
-      },
-      {
         "bank": "Şekerbank",
         "rate": 3.9
       },
@@ -152,6 +144,14 @@
         "min": 250,
         "max": 150000,
         "minTerm": 3,
+        "maxTerm": 36
+      },
+      {
+        "bank": "Akbank",
+        "rate": 4.09,
+        "min": 1000,
+        "max": 250000,
+        "minTerm": 1,
         "maxTerm": 36
       },
       {
@@ -496,11 +496,11 @@
       "bank": "Akbank",
       "newCustomer": true,
       "rate": 0,
-      "rateText": "%0 – %3,69",
+      "rateText": "%0 – %3,89",
       "total": 540000,
       "termText": "3-24 ay",
-      "items": "500.000 TL ihtiyaç kredisi %3,69 (24 ay) + 40.000 TL taksitli nakit avans %0 (3 ay)",
-      "cond": "Hesapkurdu (29 Aralık) 'Nakit Fırsatı – Yeni Müşterilere Özel' kartına göre (kredi oranı %3,79'dan %3,69'a düştü); koşulları banka kanalından teyit edin",
+      "items": "500.000 TL ihtiyaç kredisi %3,89 (24 ay) + 40.000 TL taksitli nakit avans %0 (3 ay)",
+      "cond": "Hesapkurdu (31 Aralık) 'Haftanın Fırsatları' listesinde %0–%3,89 (29 Aralık'ta kredi oranı %3,69); koşulları banka kanalından teyit edin",
       "until": ""
     },
     {
@@ -521,7 +521,7 @@
       "total": 25000,
       "term": 3,
       "items": "25.000 TL'ye varan faizsiz, masrafsız taksitli nakit avans",
-      "cond": "Kredi kartı başvurusuyla yeni müşterilere; Hesap.com (22 Aralık) kartına göre. Hesapkurdu ayrıca 25.000 TL 'Tanışma Ödülü' gösteriyor",
+      "cond": "Kredi kartı başvurusuyla yeni müşterilere; Hesap.com (22 Aralık) kartına göre. Hesapkurdu (31 Aralık) ayrıca 40.000 TL 'Tanışma Ödülü' gösteriyor (önceden 25.000 TL)",
       "until": ""
     },
     {
@@ -542,7 +542,7 @@
       "total": 75000,
       "termText": "3-6 ay",
       "items": "50.000 TL ihtiyaç kredisi (6 ay) + 25.000 TL taksitli nakit avans (3 ay)",
-      "cond": "CEPTETEB Mobil'den görüntülü görüşmeyle ilk kez müşteri olunmalı; Hoş Geldin Kredisi oranı Findeks puanına göre %0'dan başlıyor (tarih belirtilmemiş). Faizsiz taksitli nakit avans için 14 gün içinde kredi kartı başvurusu gerekli; avans kampanyası 31 Aralık 2026'ya kadar",
+      "cond": "CEPTETEB Mobil'den görüntülü görüşmeyle ilk kez müşteri olunmalı; Hoş Geldin Kredisi oranı Findeks puanına göre %0'dan başlıyor (tarih belirtilmemiş). Faizsiz taksitli nakit avans için 14 gün içinde kredi kartı başvurusu gerekli; avans kampanyası Enuygun Finans'a göre 23.05.2024–31.12.2027 (önceki kaynakta 31 Aralık 2026)",
       "until": "",
       "url": "https://www.cepteteb.com.tr/urunler/kredi/avantajli-kredi-faizsiz-tna"
     },
@@ -900,6 +900,6 @@
       "until": ""
     }
   ],
-  "campaignsDate": "2026-12-30",
-  "campaignsSource": "Hesapkurdu ihtiyaç kredisi 12 ay/100.000 TL fırsatları (29 Aralık 2026), İş Bankası kampanya sayfası (30 Aralık 2026), Gazete Birlik (10 Aralık 2026), Enuygun Finans, Hesap.com (28 Aralık 2026), QNB, Garanti BBVA ve Akbank kampanya sayfaları; listede olmayanlar için önceki veriler"
+  "campaignsDate": "2026-12-31",
+  "campaignsSource": "Hesapkurdu ihtiyaç kredisi fırsatları (31 Aralık 2026), Enuygun Finans faizsiz kredi sayfası (31 Aralık 2026), İş Bankası kampanya sayfası (30 Aralık 2026), Gazete Birlik (10 Aralık 2026), Hesap.com (28 Aralık 2026), QNB, Garanti BBVA ve Akbank kampanya sayfaları; listede olmayanlar için önceki veriler"
 }
